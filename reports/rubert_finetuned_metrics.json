@@ -1,0 +1,89 @@
+{
+  "micro_precision": 0.6471,
+  "micro_recall": 1.0,
+  "micro_f1": 0.7857,
+  "macro_precision": 0.4559,
+  "macro_recall": 0.5,
+  "macro_f1": 0.4732,
+  "token_accuracy": 0.9291,
+  "total_missed_entities_fn": 0,
+  "per_class": {
+    "имя": {
+      "TP": 11,
+      "FP": 0,
+      "FN": 0,
+      "Precision": 1.0,
+      "Recall": 1.0,
+      "F1": 1.0
+    },
+    "ДАТА": {
+      "TP": 0,
+      "FP": 0,
+      "FN": 0,
+      "Precision": 0.0,
+      "Recall": 0.0,
+      "F1": 0.0
+    },
+    "ТЕЛЕФОН": {
+      "TP": 0,
+      "FP": 0,
+      "FN": 0,
+      "Precision": 0.0,
+      "Recall": 0.0,
+      "F1": 0.0
+    },
+    "ПОЧТА": {
+      "TP": 11,
+      "FP": 0,
+      "FN": 0,
+      "Precision": 1.0,
+      "Recall": 1.0,
+      "F1": 1.0
+    },
+    "ИДЕНТИФИКАТОР": {
+      "TP": 11,
+      "FP": 6,
+      "FN": 0,
+      "Precision": 0.6471,
+      "Recall": 1.0,
+      "F1": 0.7857
+    },
+    "МЕСТО": {
+      "TP": 0,
+      "FP": 0,
+      "FN": 0,
+      "Precision": 0.0,
+      "Recall": 0.0,
+      "F1": 0.0
+    },
+    "ОРГАНИЗАЦИЯ": {
+      "TP": 11,
+      "FP": 0,
+      "FN": 0,
+      "Precision": 1.0,
+      "Recall": 1.0,
+      "F1": 1.0
+    },
+    "ВОЗРАСТ": {
+      "TP": 0,
+      "FP": 18,
+      "FN": 0,
+      "Precision": 0.0,
+      "Recall": 0.0,
+      "F1": 0.0
+    }
+  },
+  "best_epoch": 10,
+  "config": {
+    "run_name": "rubert_finetuned",
+    "model_name": "DeepPavlov/rubert-base-cased",
+    "learning_rate": 5e-05,
+    "batch_size": 2,
+    "epochs": 10,
+    "weight_decay": 0.01,
+    "max_length": 64,
+    "seed": 42,
+    "selection_metric": "entity_micro_f1"
+  },
+  "device": "cpu"
+}

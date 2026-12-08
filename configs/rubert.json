@@ -1,0 +1,11 @@
+{
+  "run_name": "rubert_finetuned",
+  "model_name": "DeepPavlov/rubert-base-cased",
+  "learning_rate": 5e-5,
+  "batch_size": 2,
+  "epochs": 10,
+  "weight_decay": 0.01,
+  "max_length": 64,
+  "seed": 42,
+  "selection_metric": "entity_micro_f1"
+}

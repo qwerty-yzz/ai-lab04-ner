@@ -1,0 +1,89 @@
+{
+  "micro_precision": 0.2737,
+  "micro_recall": 0.5909,
+  "micro_f1": 0.3741,
+  "macro_precision": 0.2066,
+  "macro_recall": 0.2955,
+  "macro_f1": 0.2266,
+  "token_accuracy": 0.7459,
+  "total_missed_entities_fn": 18,
+  "per_class": {
+    "имя": {
+      "TP": 11,
+      "FP": 27,
+      "FN": 0,
+      "Precision": 0.2895,
+      "Recall": 1.0,
+      "F1": 0.449
+    },
+    "ДАТА": {
+      "TP": 0,
+      "FP": 0,
+      "FN": 0,
+      "Precision": 0.0,
+      "Recall": 0.0,
+      "F1": 0.0
+    },
+    "ТЕЛЕФОН": {
+      "TP": 0,
+      "FP": 0,
+      "FN": 0,
+      "Precision": 0.0,
+      "Recall": 0.0,
+      "F1": 0.0
+    },
+    "ПОЧТА": {
+      "TP": 11,
+      "FP": 0,
+      "FN": 0,
+      "Precision": 1.0,
+      "Recall": 1.0,
+      "F1": 1.0
+    },
+    "ИДЕНТИФИКАТОР": {
+      "TP": 4,
+      "FP": 7,
+      "FN": 7,
+      "Precision": 0.3636,
+      "Recall": 0.3636,
+      "F1": 0.3636
+    },
+    "МЕСТО": {
+      "TP": 0,
+      "FP": 18,
+      "FN": 0,
+      "Precision": 0.0,
+      "Recall": 0.0,
+      "F1": 0.0
+    },
+    "ОРГАНИЗАЦИЯ": {
+      "TP": 0,
+      "FP": 2,
+      "FN": 11,
+      "Precision": 0.0,
+      "Recall": 0.0,
+      "F1": 0.0
+    },
+    "ВОЗРАСТ": {
+      "TP": 0,
+      "FP": 15,
+      "FN": 0,
+      "Precision": 0.0,
+      "Recall": 0.0,
+      "F1": 0.0
+    }
+  },
+  "best_epoch": 5,
+  "config": {
+    "run_name": "scibert_baseline",
+    "model_name": "allenai/scibert_scivocab_uncased",
+    "learning_rate": 5e-05,
+    "batch_size": 8,
+    "epochs": 6,
+    "weight_decay": 0.01,
+    "max_length": 128,
+    "seed": 42,
+    "selection_metric": "entity_micro_f1"
+  },
+  "device": "cuda"
+}

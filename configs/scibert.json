@@ -1,0 +1,11 @@
+{
+  "run_name": "scibert_baseline",
+  "model_name": "allenai/scibert_scivocab_uncased",
+  "learning_rate": 5e-5,
+  "batch_size": 8,
+  "epochs": 6,
+  "weight_decay": 0.01,
+  "max_length": 128,
+  "seed": 42,
+  "selection_metric": "entity_micro_f1"
+}
